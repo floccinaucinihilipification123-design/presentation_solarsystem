@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../Html"
+		},
+		{
+			"path": "../Uni-Game"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Cpp"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Html"
+	}
+}
